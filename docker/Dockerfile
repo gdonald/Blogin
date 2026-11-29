@@ -15,7 +15,7 @@
 # the day one lands, and nothing updates those pins the way Dependabot updates
 # the digest above.
 
-FROM debian@sha256:4c25275446ca371766b8b093c696782eabce06263fccacb8d5d813b3dc44b308
+FROM debian@sha256:3cda3ca472ce45507a5109c6a3907093e24d9ae67d55954c9a07a45665dafba2
 
 ARG LLVM_VERSION=21
 ARG DEBIAN_FRONTEND=noninteractive
